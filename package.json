@@ -47,7 +47,7 @@
     "@tiptap/extension-text": "3.35.3",
     "@tiptap/extensions": "3.35.3",
     "@tiptap/pm": "3.35.3",
-    "astro": "7.3.3",
+    "astro": "7.4.7",
     "solid-js": "1.9.18",
     "tailwindcss": "4.3.3"
   },
