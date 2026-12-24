@@ -34,7 +34,7 @@
     "sax": "npm:es-sax@0.1.2",
     "semver": "7.8.6",
     "sharp": "0.35.6",
-    "smol-toml": "npm:neotoml@0.0.1",
+    "smol-toml": "npm:neotoml@0.1.0",
     "unstorage": "2.0.0-beta.0"
   },
   "dependencies": {
