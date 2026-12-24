@@ -1,8 +1,8 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
+  "$schema": "https://esm.sh/wrangler/config-schema.json?raw",
 
   "name": "editor",
-  "compatibility_date": "2026-08-02",
+  "compatibility_date": "2026-12-10",
 
   "assets": {
     "directory": "./dist",
