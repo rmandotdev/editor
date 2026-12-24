@@ -7,10 +7,7 @@ export interface Page {
 
 export namespace EditorSettings {
   export type FontFamily =
-    | "Cousine"
-    | "Arial"
-    | "Times New Roman"
-    | "Courier New";
+    "Cousine" | "Arial" | "Times New Roman" | "Courier New";
   export type TextAlign = "left" | "center" | "right" | "justify";
 }
 
