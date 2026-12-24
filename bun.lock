@@ -44,7 +44,7 @@
     "sax": "npm:es-sax@0.1.2",
     "semver": "7.8.6",
     "sharp": "0.35.6",
-    "smol-toml": "npm:neotoml@0.0.1",
+    "smol-toml": "npm:neotoml@0.1.0",
     "unstorage": "2.0.0-beta.0",
   },
   "packages": {
@@ -245,10 +245,6 @@
     "@jridgewell/trace-mapping": ["@jridgewell/trace-mapping@0.3.31", "", { "dependencies": { "@jridgewell/resolve-uri": "^3.1.0", "@jridgewell/sourcemap-codec": "^1.4.14" } }, "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw=="],
 
     "@napi-rs/wasm-runtime": ["@napi-rs/wasm-runtime@1.2.7", "", { "dependencies": { "@tybys/wasm-util": "^0.10.3" }, "peerDependencies": { "@emnapi/core": "^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3", "@emnapi/runtime": "^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3" } }, "sha512-zJccwplOAbgfZju95IUHazLnx9RAPtPN2YGJXI6UbrgeaR9QfPjGrQL6ERkSAtnVCA4Q+83ApGyaX5zdpCaKkQ=="],
-
-    "@neotoml/parser": ["@neotoml/parser@0.0.1", "", {}, "sha512-fDnWeuiXkC8Su89mG19QnfANFGXNWmBU0TZyGEbmK60BsQi8LfkMwtYn2vNbxbRUVv2eL+1TMQjxjprK881Xug=="],
-
-    "@neotoml/stringifier": ["@neotoml/stringifier@0.0.1", "", {}, "sha512-9D7uAcdmfRGlpMH4mBDAA17OIzgwoV9Y9JL+k2DlnoCfDrJl+abQDMLC7DrbM68u+9sSW0cpLDD6vAqy58tr/A=="],
 
     "@oslojs/encoding": ["@oslojs/encoding@1.1.0", "", {}, "sha512-70wQhgYmndg4GCPxPPxPGevRKqTIJ2Nh4OkiMWmDAVYsTQ+Ta7Sq+rPevXyXGdzr30/qZBnyOalCszoMxlyldQ=="],
 
@@ -800,7 +796,7 @@
 
     "sisteransi": ["sisteransi@2.0.1", "", {}, "sha512-Xeg0ma58PRiVJnAZKotI4Re8LKcjRIvle3ynYviPguyb7NVYgMqnhCf0zQxxkKj26vxL0ZPsC9cicDyRDeZbwA=="],
 
-    "smol-toml": ["neotoml@0.0.1", "", { "dependencies": { "@neotoml/parser": "0.0.1", "@neotoml/stringifier": "0.0.1" } }, "sha512-ZD0ysnTfSJkMOoudnnMnfnXFtV5hi0TvO5CB4QG0bwT0wqwagIWe8tDcFsHAfgZsZJ0J8uCxlpIXFcK7ff1CCg=="],
+    "smol-toml": ["neotoml@0.1.0", "", {}, "sha512-4EehZpH3xLaYFh+JUSbR+v4zhGZVvbYBZ04eJVqlaI3pyzZ74/l/mmZ5KQcqPAtr6G+R+Ut8EvNNS7wrNS8HaA=="],
 
     "solid-js": ["solid-js@1.9.21", "", { "dependencies": { "csstype": "^3.1.0", "seroval": "~1.6.11", "seroval-plugins": "~1.6.8" } }, "sha512-KN9H1aPHJHJG3si1y1PUJVohSellzJ2U2ls7HyfaRgYhBuVcXt7djyrLrEShDERfF1V0KfRvNa/QoMowawQbVQ=="],
 
