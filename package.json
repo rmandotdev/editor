@@ -52,7 +52,7 @@
     "tailwindcss": "4.3.5"
   },
   "devDependencies": {
-    "@astrojs/solid-js": "7.1.6",
+    "@astrojs/solid-js": "8.0.1",
     "@biomejs/biome": "2.6.12",
     "@gameroman/config": "0.3.0",
     "@tailwindcss/vite": "4.3.5",
